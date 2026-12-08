@@ -1,0 +1,18 @@
+{
+  "nav.dashboard": "Dashboard",
+  "nav.marketIntelligence": "Intelijen Pasar",
+  "nav.competitorIntelligence": "Intelijen Kompetitor",
+  "nav.nicheAnalyzer": "Analisis Niche",
+  "nav.contentStrategy": "Strategi Konten",
+  "nav.aiContentStudio": "Studio Konten AI",
+  "nav.performanceCenter": "Pusat Performa",
+  "nav.settings": "Pengaturan",
+  "nav.subscription": "Langganan",
+  "common.demoLabel": "DATA DEMO",
+  "common.aiLabel": "HASIL AI",
+  "common.verifiedLabel": "TERVERIFIKASI",
+  "common.configRequired": "Konfigurasi diperlukan",
+  "common.configRequiredBody": "Fitur ini membutuhkan konfigurasi Supabase dan/atau penyedia AI. Lihat docs/SUPABASE_SETUP.md dan docs/AI_CONFIGURATION.md.",
+  "dashboard.title": "Dashboard",
+  "dashboard.subtitle": "Ringkasan intelijen konten global Anda"
+}

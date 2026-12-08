@@ -1,0 +1,18 @@
+{
+  "nav.dashboard": "Dashboard",
+  "nav.marketIntelligence": "Market Intelligence",
+  "nav.competitorIntelligence": "Competitor Intelligence",
+  "nav.nicheAnalyzer": "Niche Analyzer",
+  "nav.contentStrategy": "Content Strategy",
+  "nav.aiContentStudio": "AI Content Studio",
+  "nav.performanceCenter": "Performance Center",
+  "nav.settings": "Settings",
+  "nav.subscription": "Subscription",
+  "common.demoLabel": "DEMO DATA",
+  "common.aiLabel": "AI GENERATED",
+  "common.verifiedLabel": "VERIFIED",
+  "common.configRequired": "Configuration required",
+  "common.configRequiredBody": "This feature needs Supabase and/or an AI provider to be configured. See docs/SUPABASE_SETUP.md and docs/AI_CONFIGURATION.md.",
+  "dashboard.title": "Dashboard",
+  "dashboard.subtitle": "Your global content intelligence at a glance"
+}

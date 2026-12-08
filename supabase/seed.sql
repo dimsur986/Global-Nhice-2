@@ -1,0 +1,2 @@
+-- Data contoh untuk pengembangan lokal saja. JANGAN dijalankan di production.
+-- Jalankan: supabase db reset  (otomatis menjalankan seed.sql di environment lokal)
